@@ -8,9 +8,9 @@ Aqui estão os dois truques do Reel e o pedido pronto. Funciona com qualquer pro
 
 No link do projeto, apaga o `hub` e escreve `diagram`:
 
-| Antes | Depois |
-|---|---|
-| `github.com/kalango99/remoto` | [`gitdiagram.com/kalango99/remoto`](https://gitdiagram.com/kalango99/remoto) |
+Antes: `github.com/kalango99/remoto`
+
+Depois: [`gitdiagram.com/kalango99/remoto`](https://gitdiagram.com/kalango99/remoto)
 
 Cada caixa é uma parte do projeto, e as linhas mostram como uma conversa com a outra. Clicou na caixa, abre o arquivo dela.
 
@@ -20,9 +20,9 @@ Se ninguém pediu o mapa daquele projeto ainda, o site faz na hora e demora um p
 
 ## 2. Virar um texto só: `hub` vira `ingest`
 
-| Antes | Depois |
-|---|---|
-| `github.com/kalango99/remoto` | [`gitingest.com/kalango99/remoto`](https://gitingest.com/kalango99/remoto) |
+Antes: `github.com/kalango99/remoto`
+
+Depois: [`gitingest.com/kalango99/remoto`](https://gitingest.com/kalango99/remoto)
 
 O projeto vira um texto só. Clica em **Copy all** para copiar tudo.
 
@@ -31,7 +31,8 @@ O projeto vira um texto só. Clica em **Copy all** para copiar tudo.
 Cola o texto do projeto numa conversa nova do Claude e, embaixo, este pedido:
 
 ```text
-Leia tudo e me explique este projeto como se eu nunca tivesse programado
+Leia tudo e me explique este projeto
+como se eu nunca tivesse programado
 ```
 
 Foi esse que eu usei no Reel. A resposta para o Remoto começou assim:
@@ -43,11 +44,9 @@ Foi esse que eu usei no Reel. A resposta para o Remoto começou assim:
 - **O mapa é feito por IA.** Na dúvida, abre o arquivo e confere.
 - **Projeto muito grande não cabe de uma vez.** O [Gitingest](https://gitingest.com) mostra o tamanho em `Estimated tokens`:
 
-  | Projeto | Arquivos | Tokens |
-  |---|---|---|
-  | kalango99/remoto | 45 | 73,9 mil |
-  | microsoft/markitdown | 162 | 247,9 mil |
-  | cjpais/handy | 413 | 1,1 milhão |
+  - Remoto: 45 arquivos, 73,9 mil tokens
+  - MarkItDown: 162 arquivos, 247,9 mil tokens
+  - Handy: 413 arquivos, 1,1 milhão de tokens
 
   Se não couber, copia só a pasta ou o arquivo que você quer entender.
 - **Só projeto público.** Código fechado, de empresa ou de cliente não vai para site de outra pessoa.
